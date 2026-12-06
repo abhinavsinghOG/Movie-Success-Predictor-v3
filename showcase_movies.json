@@ -1,0 +1,112 @@
+[
+ {
+  "name": "Forrest Gump",
+  "year": 1994,
+  "genre": "Drama",
+  "rating": "PG-13",
+  "score": 8.8,
+  "budget": 55000000.0,
+  "gross": 678226133.0,
+  "multiple": 12.33,
+  "outcome": "hit"
+ },
+ {
+  "name": "American History X",
+  "year": 1998,
+  "genre": "Drama",
+  "rating": "R",
+  "score": 8.5,
+  "budget": 20000000.0,
+  "gross": 23875127.0,
+  "multiple": 1.19,
+  "outcome": "flop"
+ },
+ {
+  "name": "Fight Club",
+  "year": 1999,
+  "genre": "Drama",
+  "rating": "R",
+  "score": 8.8,
+  "budget": 63000000.0,
+  "gross": 101209702.0,
+  "multiple": 1.61,
+  "outcome": "hit"
+ },
+ {
+  "name": "The Matrix",
+  "year": 1999,
+  "genre": "Action",
+  "rating": "R",
+  "score": 8.7,
+  "budget": 63000000.0,
+  "gross": 466364845.0,
+  "multiple": 7.4,
+  "outcome": "hit"
+ },
+ {
+  "name": "Donnie Darko",
+  "year": 2001,
+  "genre": "Drama",
+  "rating": "R",
+  "score": 8.0,
+  "budget": 6000000.0,
+  "gross": 6981586.0,
+  "multiple": 1.16,
+  "outcome": "flop"
+ },
+ {
+  "name": "Se7en",
+  "year": 1995,
+  "genre": "Crime",
+  "rating": "R",
+  "score": 8.6,
+  "budget": 33000000.0,
+  "gross": 327333559.0,
+  "multiple": 9.92,
+  "outcome": "hit"
+ },
+ {
+  "name": "Blade Runner",
+  "year": 1982,
+  "genre": "Action",
+  "rating": "R",
+  "score": 8.1,
+  "budget": 28000000.0,
+  "gross": 41676878.0,
+  "multiple": 1.49,
+  "outcome": "flop"
+ },
+ {
+  "name": "The Silence of the Lambs",
+  "year": 1991,
+  "genre": "Crime",
+  "rating": "R",
+  "score": 8.6,
+  "budget": 19000000.0,
+  "gross": 272742922.0,
+  "multiple": 14.35,
+  "outcome": "hit"
+ },
+ {
+  "name": "Memento",
+  "year": 2000,
+  "genre": "Mystery",
+  "rating": "R",
+  "score": 8.4,
+  "budget": 9000000.0,
+  "gross": 40047078.0,
+  "multiple": 4.45,
+  "outcome": "hit"
+ },
+ {
+  "name": "The Thing",
+  "year": 1982,
+  "genre": "Horror",
+  "rating": "R",
+  "score": 8.1,
+  "budget": 15000000.0,
+  "gross": 19632053.0,
+  "multiple": 1.31,
+  "outcome": "flop"
+ }
+]
