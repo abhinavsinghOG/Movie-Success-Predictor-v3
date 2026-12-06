@@ -72,33 +72,7 @@ The app compares the hit probability to 50%:
 | GET | `/` | Serves `index.html` |
 | GET | `/api/options` | Dropdown values and ranges |
 | GET | `/api/showcase` | The demo films |
-| POST | `/api/predict` | Returns `prediction` (hit or flop), `probability` and `confidence` |
-
----
-
-## Run it on your computer
-
-```bash
-pip install -r requirements.txt
-python app.py
-```
-
-Then open http://127.0.0.1:5000.
-
-Keep all six files in the same folder. The library versions in `requirements.txt` must match the ones the model was trained with, otherwise the pickle may not load.
-
-## Deploy on Render
-
-1. Push all six files to the main folder of this GitHub repo.
-2. On [render.com](https://render.com), choose **New + → Web Service** and connect the repo.
-3. Use these settings:
-   - **Build command:** `pip install -r requirements.txt`
-   - **Start command:** `gunicorn app:app`
-4. Deploy. Render serves both the page and the predictions from one link.
-
-On Render's free plan the site sleeps when nobody uses it, so the first load can take about a minute.
-
-If you host `index.html` on a different site than the backend, set the `CORS_ORIGIN` environment variable on the backend to the address of that site, and put the backend address in `API_URL` at the top of the script in `index.html`.
+| POST | `/api/predict` | Returns `prediction` (hit or flop), `probability` and `confidence` 
 
 ---
 
